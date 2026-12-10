@@ -21,9 +21,9 @@ câu hỏi -> embed -> similarity search top-k -> chunk + file + trang
 
 | chunk_size | overlap | Số chunk | Hit rate@3 |
 | ---------- | ------- | -------- | ---------- |
-| 300        | 0       | 111/11   | 10/10      |
-| **800**    | **80**  | \_\_\_   | **10/10**  |
-| 1500       | 300     | 30/30    | 10/10      |
+| 300        | 0       | 111      | 10/10      |
+| **800**    | **80**  | 44       | **10/10**  |
+| 1500       | 300     | 30       | 10/10      |
 
 **Chọn: 800 / 80.** Cả 3 cấu hình cùng điểm, nên chọn mức giữa: đủ chứa trọn một đề bài, ít chunk hơn 300.
 

@@ -27,7 +27,7 @@ INGEST (chạy 1 lần / khi có tài liệu mới)
  PDF/MD/TXT -> load -> chunk -> embed -> lưu Chroma (kèm metadata: file, trang)
 
 QUERY (mỗi câu hỏi)
- câu hỏi -> embed -> vector search top-k -> (lọc ngưỡng) -> ghép prompt -> Claude -> câu trả lời + nguồn
+ câu hỏi -> embed -> vector search top-k -> (lọc ngưỡng) -> ghép prompt -> Gemini -> câu trả lời + nguồn
 ```
 
 ## 3. Tech stack
@@ -35,10 +35,10 @@ QUERY (mỗi câu hỏi)
 | Phần | Chọn | Ghi chú |
 |---|---|---|
 | Ngôn ngữ | Python 3.11+ | |
-| Orchestration | LangChain | `langchain`, `langchain-text-splitters`, `langchain-community`, `langchain-chroma`, `langchain-anthropic` |
+| Orchestration | LangChain | `langchain`, `langchain-text-splitters`, `langchain-community`, `langchain-chroma`, `langchain-google-genai` |
 | Vector DB | Chroma | lưu local, không cần dựng server |
 | LLM | Gemini API (gói free) | model `gemini-3.5-flash-lite`, thư viện `langchain-google-genai` |
-| **Embedding** | model local (sentence-transformers) | **Claude API không có embedding.** Chọn model đa ngôn ngữ nếu tài liệu có tiếng Việt, ví dụ họ `multilingual-e5` hoặc `bge-m3`. Cần `langchain-huggingface` |
+| **Embedding** | model local (sentence-transformers) | Chọn model đa ngôn ngữ nếu tài liệu có tiếng Việt, ví dụ họ `multilingual-e5` hoặc `bge-m3`. Cần `langchain-huggingface` |
 | Giao diện | Streamlit | nhanh, ít code |
 | Test | pytest | |
 
@@ -51,7 +51,7 @@ rag-doc-assistant/
 ├─ app/
 │  ├─ ingest.py       # load + chunk + embed + lưu Chroma
 │  ├─ retriever.py    # search, lọc ngưỡng
-│  ├─ generator.py    # prompt + gọi Claude
+│  ├─ generator.py    # prompt + gọi Gemini
 │  ├─ chain.py        # nối retriever + generator
 │  └─ config.py
 ├─ data/docs/         # tài liệu đầu vào
@@ -72,7 +72,7 @@ rag-doc-assistant/
 **Mục tiêu:** nạp tài liệu vào Chroma, tìm kiếm được bằng tay.
 
 **Công việc**
-- Ngày 1: Dựng repo, venv, `.env`. Chuẩn bị 5-10 tài liệu thật (PDF môn học, tài liệu kỹ thuật). Gọi thử Claude API một câu.
+- Ngày 1: Dựng repo, venv, `.env`. Chuẩn bị 5-10 tài liệu thật (PDF môn học, tài liệu kỹ thuật). Gọi thử Gemini API một câu.
 - Ngày 2: **Bản tay trước:** viết script nhỏ 4 chunk tự gõ, tự embed bằng model local, tự tính cosine, in ra chunk giống câu hỏi nhất. Chưa dùng LangChain. Mục đích: thấy cơ chế trước khi có framework che.
 - Ngày 3: Load tài liệu bằng LangChain loader (PDF theo trang, giữ metadata `source`, `page`). Chunk bằng `RecursiveCharacterTextSplitter`.
 - Ngày 4: Thử nghiệm chunking: thử 3 cỡ chunk (ví dụ 300, 800, 1500 ký tự) và overlap (0, 10%, 20%). In vài chunk ra xem có bị cắt giữa ý không.
@@ -105,7 +105,7 @@ Ghi vào cuối tuần:
 
 **Công việc**
 - Ngày 1: Làm `retriever.py`. So sánh `similarity_search` và MMR (đa dạng hóa kết quả). Thử `k` = 2, 4, 8. Lấy điểm tương đồng và đặt ngưỡng.
-- Ngày 2: Làm `generator.py`: system prompt "chỉ dùng tài liệu", mỗi ý ghi `[file, trang]`. Gọi Claude bằng `langchain-anthropic`.
+- Ngày 2: Làm `generator.py`: system prompt "chỉ dùng tài liệu", mỗi ý ghi `[file, trang]`. Gọi Gemini bằng `langchain-google-genai`.
 - Ngày 3: Xử lý "không biết": nếu không chunk nào qua ngưỡng, trả "không tìm thấy trong tài liệu" mà không gọi LLM. Thử các câu hỏi ngoài tài liệu.
 - Ngày 4: Hội thoại nhiều lượt: viết lại câu hỏi tiếp nối ("còn cái thứ hai thì sao?") thành câu hỏi độc lập trước khi tìm kiếm. Thêm streaming câu trả lời.
 - Ngày 5: Thử phá hệ thống: câu hỏi mơ hồ, câu hỏi cần ghép hai tài liệu, câu hỏi tài liệu có thông tin mâu thuẫn. Ghi lại lỗi và sửa prompt hoặc tham số.
@@ -138,7 +138,7 @@ Ghi vào cuối tuần:
 
 **Công việc**
 - Ngày 1: Làm `eval/questions.json`: 20-30 câu hỏi, mỗi câu có đáp án đúng và nguồn đúng; thêm 5 câu ngoài tài liệu.
-- Ngày 2: Viết `run_eval.py`. Chỉ số: **hit rate@k** (nguồn đúng có nằm trong top-k không), tỷ lệ từ chối đúng, tỷ lệ câu trả lời có nguồn hợp lệ. Có thể thêm bước dùng Claude làm "giám khảo" chấm câu trả lời có đúng với đáp án không, nhưng ghi rõ giới hạn.
+- Ngày 2: Viết `run_eval.py`. Chỉ số: **hit rate@k** (nguồn đúng có nằm trong top-k không), tỷ lệ từ chối đúng, tỷ lệ câu trả lời có nguồn hợp lệ. Có thể thêm bước dùng Gemini làm "giám khảo" chấm câu trả lời có đúng với đáp án không, nhưng ghi rõ giới hạn.
 - Ngày 3: Dùng kết quả eval để chỉnh: so sánh 2-3 cấu hình (cỡ chunk, k, ngưỡng), ghi bảng trước/sau.
 - Ngày 4: Giao diện Streamlit: khung chat, hiện nguồn dưới mỗi câu trả lời, nút nạp thêm tài liệu. Xử lý lỗi (hết quota, file hỏng).
 - Ngày 5: README, sơ đồ pipeline, ảnh/GIF demo, kiểm tra chạy từ máy sạch.
@@ -181,7 +181,7 @@ Ghi vào cuối tuần:
 - [ ] Bảng eval trước/sau khi chỉnh
 - [ ] Mục "Quyết định thiết kế" (vì sao chọn cỡ chunk, model embedding, ngưỡng)
 - [ ] Mục "Hạn chế và hướng phát triển"
-- [ ] Bullet CV: "Xây pipeline RAG (chunking, embedding, vector search, grounded generation) trên Chroma + Claude; đạt ___% hit rate@4 và ___% từ chối đúng trên bộ ___ câu hỏi đánh giá."
+- [ ] Bullet CV: "Xây pipeline RAG (chunking, embedding, vector search, grounded generation) trên Chroma + Gemini; đạt ___% hit rate@4 và ___% từ chối đúng trên bộ ___ câu hỏi đánh giá."
 
 ## 10. Quy tắc làm việc
 

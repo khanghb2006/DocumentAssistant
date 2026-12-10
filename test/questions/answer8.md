@@ -1,6 +1,6 @@
 # Bội số đặc biệt là gì? Số chỉ gồm toàn chữ số 9 và chia hết cho P
 
-## [0.227] HSG9_004.pdf - trang 1
+## [0.161] HSG9_004.pdf - trang 1
 Trang 2/3 
 Bài 2 (5.0 điểm). BỘI SỐ ĐẶC BIỆT 
 Bo đang luyện thi vào lớp 10 chuyên Tin của trường THPT chuyên A. Chủ đề thầy giáo 
@@ -14,22 +14,9 @@ quá M.
 Dữ liệu vào: Gồm hai số nguyên 𝑃 và M  trên cùng một dòng. 
 Kết quả: In ra một số duy nhất là số lượng các số 𝑋 thoả mãn yêu cầu. 
 Ví dụ: 
-INPUT OUTPUT Giải thích 
-7 7 1 Với 𝑃 = 7 và 𝑀 = 7: có duy nhất một số  
- 𝑋 = 999999 thoả mãn. 
-Ràng buộc: 
-- Subtask 1 (60% số điểm): P < 104; M  ≤ 18 . 
- - Subtask 3 (40% số điểm): 104 ≤ 𝑃 < 106; 𝑀 ≤ 107. 
-Bài 3 (5.0 điểm). BÌNH CHỌN 
- Nhân dịp chào mừng ngày nhà giáo Việt Nam 20/11, Trường THCS X tổ chức cuộc 
-thi làm video với chủ đề “Thầy cô trong mắt em”. Các tác phẩm dự thi sẽ được đăng tải trên 
-fanpage của nhà trường để bình chọn bằng các lượt thích và chia sẻ. Mỗi lượt thích được tính 
-1 điểm, mỗi lượt chia sẻ được tính 2 điểm. 
-Kết thúc cuộc thi, ban tổ chức xuất được danh sách gồm 𝑛 số nguyên dương 
-𝑎1, 𝑎2, . . . , 𝑎𝑛, trong đó 𝑎𝑖 là số điểm bình chọn của tác phẩm thứ 𝑖. 
- Ban tổ chức cần xử lí 𝑞 truy vấn.
+INPUT OUTPUT Giải thích
 
-## [0.272] HaiPhong2025.pdf - trang 4
+## [0.270] HaiPhong2025.pdf - trang 4
 Kỳ Thi HSG Thành Phố Cấp THCS
 Năm học 2024 – 2025 Môn: Tin học
 Bài 4
@@ -52,26 +39,27 @@ Sample Input 1 Sample Output 1
 Sample Input 2 Sample Output 2
 29 97
 Notes
-Test 1: Số đặc biệt thứ 8 trong dãy là: 15
-1; 3; 5; 7; 9; 11; 13; 15;
-Test 2: Số đặc biệt thứ 29 trong dãy là: 97
-1; 3; 5; 7; 9; 11; 13; 15; 17; 19; 31; 33; 35; 37; 39; 51; 53; 55; 57; 59; . . . ; 97;
-HSG Tin học THCS Hải Phòng Bài 4 5
 
-## [0.313] HSG_005.pdf - trang 0
+## [0.295] HSG_005.pdf - trang 0
+(Pascal, Free Pascal, C++ hoặc Python) 
+Bài 1 (6 điểm). Chia hết 
+ Cho số nguyên dương N và hai số nguyên tố A, B. Hỏi có bao nhiêu số không lớn hơn 
+N chỉ chia hết cho A hoặc B? 
+Dữ liệu: Vào từ tệp văn bản CHIAHET.INP gồm:  
+- Dòng 1 ghi số nguyên dương N; 
+- Dòng 2 ghi 2 số nguyên tố A, B. 
+Kết quả: Ghi ra tệp văn bản CHIAHET.OUT một số là kết quả của bài toán. 
+Ví dụ:  
+CHIAHET.INP CHIAHET.OUT Giải thích 
+10 
+2 3 
+6 Các số chia hết cho 2 là 2, 4, 6, 8, 10. 
+Các số chia hết cho 3 là 3, 6, 9. 
 Các số chỉ chia hết cho 2 hoặc 3 là 2, 3, 4, 
 8, 9, 10 (6 số). Số 6 chia hết cho cả 2 và 3. 
 Giới hạn: 
  Subtask 1: Có 36 test (90%) tương ứng 5,4 điểm với N≤106, A, B<N; 
  Subtask 2: Có 4 test (10%) tương ứng với 0,6 điểm với 106<N≤109, A, B<N. 
-Bài 2 (6 điểm). Số có 3 ước  
-Một số nguyên dương có đúng 3 ước số nguyên dương khác nhau được gọi là số TNUM. 
-Cho trước một dãy N số nguyên dương, xác định các số đã cho có phải là số TNUM hay 
-không? 
-Dữ liệu: Vào từ tệp văn bản TNUM.INP có cấu trúc như sau:  
-- Dòng đầu tiên ghi số N; 
-- Dòng tiếp theo ghi N số nguyên dương a1, a2 ... aN. 
-Kết quả: Ghi ra tệp văn bản TNUM.OUT gồm N dòng, dòng thứ i ghi YES nếu số thứ i là số 
-TNUM, ngược lại thì ghi NO.
+Bài 2 (6 điểm). Số có 3 ước
 
 Kết quả: Đúng (top-1)
