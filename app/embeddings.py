@@ -1,7 +1,7 @@
 from langchain_huggingface import HuggingFaceEmbeddings
 
 class E5Embeddings(HuggingFaceEmbeddings):
-    # Model e5 cần tiền tố `passage` cho tài liệu và `query` cho câu hỏi
+    # e5 models need a `passage` prefix for documents and `query` for questions
     
     def embed_documents(self , texts : list[str]) -> list[list[float]]:
         return super().embed_documents([f"passage: {t}" for t in texts])

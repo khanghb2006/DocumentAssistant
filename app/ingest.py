@@ -10,7 +10,7 @@ def main() -> None:
     store = open_store(settings.chroma_dir , build_embeddings(settings.embedding_model))
     added = add_chunks(store , chunks)
     
-    print(f"{len(docs)} trang -> {added} chunk, kho hiện có {store._collection.count()}")
+    print(f"{len(docs)} pages -> {added} chunks, store now has {store._collection.count()}")
     
 
 if __name__ == "__main__":
