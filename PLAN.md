@@ -37,7 +37,7 @@ QUERY (mỗi câu hỏi)
 | Ngôn ngữ | Python 3.11+ | |
 | Orchestration | LangChain | `langchain`, `langchain-text-splitters`, `langchain-community`, `langchain-chroma`, `langchain-anthropic` |
 | Vector DB | Chroma | lưu local, không cần dựng server |
-| LLM | Claude API | model `claude-sonnet-5-5` |
+| LLM | Gemini API (gói free) | model `gemini-3.5-flash-lite`, thư viện `langchain-google-genai` |
 | **Embedding** | model local (sentence-transformers) | **Claude API không có embedding.** Chọn model đa ngôn ngữ nếu tài liệu có tiếng Việt, ví dụ họ `multilingual-e5` hoặc `bge-m3`. Cần `langchain-huggingface` |
 | Giao diện | Streamlit | nhanh, ít code |
 | Test | pytest | |
