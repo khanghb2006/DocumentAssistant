@@ -1,6 +1,6 @@
 # Đếm số cách chọn dãy chậu hoa liên tiếp có đúng k chậu có số bông hoa lẻ
 
-## [0.157] HSG9_004.pdf - trang 2
+## [0.178] HSG9_004.pdf - trang 2
 Trang 3/3 
 Bài 4 (5,0 điểm). CHỤP ẢNH 
  Dọc theo con đường dẫn vào nhà ông bà BiBo được trang trí bởi 𝑛 chậu hoa, mỗi chậu 
@@ -14,10 +14,27 @@ Dữ liệu vào: Có cấu trúc như sau:
 + Dòng 1: Hai số nguyên 𝑛, 𝑘 (0 ≤ 𝑘 ≤ 𝑛); 
 + Dòng 2: 𝑛 số nguyên 𝑎1, 𝑎2, … , 𝑎𝑛. 
 Kết quả: In ra một số nguyên duy nhất thỏa mãn yêu cầu bài toán. 
-Ví dụ:
+Ví dụ: 
+INPUT OUTPUT Giải thích 
+4 2 
+1 3 2 3 
+3 Có 3 cách chọn thoả mãn ở các vị trí bắt 
+đầu và kết thúc là (1,2), (1,3) và (2,4). 
+Ràng buộc: 
+- Subtask 1 (30% số điểm): 1 ≤ 𝑛 < 100; 
+ - Subtask 2 (30% số điểm): 100 ≤ 𝑛 ≤ 5.103.  
+ - Subtask 3 (40% số điểm): không có ràng buộc gì thêm.  
+ 
+ 
+--------------HẾT------------- 
+ 
+Họ và tên...................................................... Số báo danh...............................
 
-## [0.277] HSG9_004.pdf - trang 1
-Ban tổ chức cần xử lí 𝑞 truy vấn.  
+## [0.276] HSG9_004.pdf - trang 1
+1 điểm, mỗi lượt chia sẻ được tính 2 điểm. 
+Kết thúc cuộc thi, ban tổ chức xuất được danh sách gồm 𝑛 số nguyên dương 
+𝑎1, 𝑎2, . . . , 𝑎𝑛, trong đó 𝑎𝑖 là số điểm bình chọn của tác phẩm thứ 𝑖. 
+ Ban tổ chức cần xử lí 𝑞 truy vấn.  
 Yêu cầu: Với mỗi truy vấn, hãy cho biết có bao nhiêu tác phẩm có đúng 𝑘 điểm bình chọn. 
 Dữ liệu vào: Có cấu trúc như sau: 
 + Dòng 1: Hai số nguyên dương 𝑛 và 𝑞; 
@@ -42,7 +59,7 @@ Ràng buộc:
  - Subtask 2 (30% số điểm): 2. 103 ≤ 𝑛 ≤ 105; 1 ≤ 𝑞 ≤ 105; 𝑎𝑖, 𝑘 ≤ 106. 
  - Subtask 3 (40% số điểm): 2. 103 ≤ 𝑛 ≤ 105; 1 ≤ 𝑞 ≤ 105; 𝑎𝑖, 𝑘 ≤ 109.
 
-## [0.297] HSG_005.pdf - trang 1
+## [0.293] HSG_005.pdf - trang 1
 Trang 2 
  
 Ví dụ: 
@@ -70,6 +87,15 @@ CAPSO.INP CAPSO.OUT
 1 5 0 
 0 1 7 5 
  
-3
+3 
+Giới hạn: 
+• Subtask 1: có 25 test (62,5%) tương ứng 2,5 điểm với N, M≤ 103; 
+• Subtask 2: có 10 test (25%) tương ứng 1,0 điểm với 103<N, M≤105; 
+• Subtask 3: có 5 test (12,5%) tương ứng 0,5 điểm với 105<N, M≤107. 
+Bài 4 (4 điểm). Chia quà 
+Bố của hai anh em Bắc và Giang vừa có một chuyến đi công tác về. Ông đã chuẩn bị N 
+gói quà, các gói quà được đánh số từ 1 đến N, gói quà thứ i có giá trị là ai. Ông sẽ chia hết số 
+quà cho hai anh em Bắc và Giang vì hai anh em đã động viên ông trong suốt quãng thời gian 
+ông đi công tác. Ông chia quà thành hai phần với tổng giá trị của từng phần là S1 và S2, độ
 
 Kết quả: Đúng (top-1)

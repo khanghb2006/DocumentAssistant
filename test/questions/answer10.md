@@ -1,6 +1,6 @@
 # Đề Bắc Giang: đếm số cặp (i, j) sao cho a_i bằng b_j, giới hạn dữ liệu là bao nhiêu?
 
-## [0.256] HSG_005.pdf - trang 1
+## [0.245] HSG_005.pdf - trang 1
 Trang 2 
  
 Ví dụ: 
@@ -28,39 +28,6 @@ CAPSO.INP CAPSO.OUT
 1 5 0 
 0 1 7 5 
  
-3
-
-## [0.264] HSG_005.pdf - trang 2
-Trang 3 
- 
-Dữ liệu: Vào từ tệp văn bản CHIAQUA.INP gồm: 
-- Dòng 1 ghi số nguyên dương N; 
-- Dòng 2 ghi N số a1, a2,..aN (1≤ai≤10000, i=1..N); 
-- Dòng 3 ghi dãy gồm N số (số 1 hoặc số 2) tương ứng với cách chia quà ban đầu của 
-bố Bắc và Giang (số thứ i bằng 1 thì ông chia gói quà thứ i cho Bắc, số thứ i bằng 2 thì ông 
-chia gói quà thứ i cho Giang). 
-Kết quả: Ghi ra tệp văn bản CHIAQUA.OUT gồm: 
-- Dòng 1 ghi độ chênh lệch của cách chia ban đầu; 
-- Dòng 2 ghi độ chênh lệch nhỏ nhất tìm được. 
-Ví dụ: 
-CHIAQUA.INP CHIAQUA.OUT 
-5 
-10 15 14 8 10 
-1 2 1 2 1 
-11 
-1 
-Giới hạn: 
-• Subtask 1: có 30 test (75%) tương ứng 3,0 điểm với 1<N≤20; 
-• Subtask 2: có 10 test (25%) tương ứng 1,0 điểm với 20<N≤100. 
-Ghi chú: Với mỗi bộ test thí sinh đưa ra kết quả dòng một đúng được 75% điểm, kết quả
-
-## [0.277] HSG_005.pdf - trang 1
-Ví dụ: 
-CAPSO.INP CAPSO.OUT 
-3 4 
-1 5 0 
-0 1 7 5 
- 
 3 
 Giới hạn: 
 • Subtask 1: có 25 test (62,5%) tương ứng 2,5 điểm với N, M≤ 103; 
@@ -70,7 +37,52 @@ Bài 4 (4 điểm). Chia quà
 Bố của hai anh em Bắc và Giang vừa có một chuyến đi công tác về. Ông đã chuẩn bị N 
 gói quà, các gói quà được đánh số từ 1 đến N, gói quà thứ i có giá trị là ai. Ông sẽ chia hết số 
 quà cho hai anh em Bắc và Giang vì hai anh em đã động viên ông trong suốt quãng thời gian 
-ông đi công tác. Ông chia quà thành hai phần với tổng giá trị của từng phần là S1 và S2, độ 
-chệnh lệch giữa hai phần quà là |S1-S2| và mỗi anh em sẽ nhận một trong hai phần quà đó.
+ông đi công tác. Ông chia quà thành hai phần với tổng giá trị của từng phần là S1 và S2, độ
+
+## [0.278] Array.pdf - trang 7
+Vòng Lặp – Mảng – Sắp Xếp
+Training Contest
+H. Cặp Số Gần Nhau
+Time limit: 1 second Memory limit: 256MB
+Cho dãy số nguyên a1, a2, . . . , an và số nguyên k.
+Yêu cầu: Đếm số cặp chỉ số (i, j) sao cho i < j và |ai − aj| ≤ k.
+Input
+• Dòng đầu tiên chứa hai số nguyên n, k (1 ≤ n ≤ 2 · 105, 0 ≤ k ≤ 2 · 109).
+• Dòng thứ hai chứa n số nguyên a1, a2, . . . , an (|ai| ≤ 109).
+Output
+• In ra số cặp thoả mãn.
+Subtasks
+• 60% số điểm: n ≤ 5000.
+• 40% số điểm: không có ràng buộc gì thêm.
+Sample Input 1 Sample Output 1
+5 2
+7 1 3 8 4
+3
+Notes
+Ba cặp giá trị thoả mãn là (1, 3), (3, 4) và (7, 8).
+AlgoCore 2026 H. Cặp Số Gần Nhau 8
+
+## [0.280] Array.pdf - trang 9
+Vòng Lặp – Mảng – Sắp Xếp
+Training Contest
+J. Bộ Ba Tổng Không
+Time limit: 2 seconds Memory limit: 256MB
+Cho dãy số nguyên a1, a2, . . . , an.
+Yêu cầu: Đếm số bộ ba chỉ số (i, j, k) sao cho i < j < k và ai + aj + ak = 0.
+Input
+• Dòng đầu tiên chứa số nguyên n (3 ≤ n ≤ 5000).
+• Dòng thứ hai chứa n số nguyên a1, a2, . . . , an (|ai| ≤ 109).
+Output
+• In ra số bộ ba thoả mãn.
+Subtasks
+• 40% số điểm: n ≤ 300.
+• 60% số điểm: không có ràng buộc gì thêm.
+Sample Input 1 Sample Output 1
+6
+-1 0 1 2 -1 -4
+3
+Notes
+Các bộ giá trị là (−1, 0, 1) (xuất hiện 2 lần do có hai số −1) và (−1,−1, 2).
+AlgoCore 2026 J. Bộ Ba Tổng Không 10
 
 Kết quả: Đúng (top-1)

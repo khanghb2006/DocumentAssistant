@@ -46,21 +46,38 @@ Sample Input 1 Sample Output 1
 Sample Input 2 Sample Output 2
 29 97
 Notes
+Test 1: Số đặc biệt thứ 8 trong dãy là: 15
+1; 3; 5; 7; 9; 11; 13; 15;
+Test 2: Số đặc biệt thứ 29 trong dãy là: 97
+1; 3; 5; 7; 9; 11; 13; 15; 17; 19; 31; 33; 35; 37; 39; 51; 53; 55; 57; 59; . . . ; 97;
+HSG Tin học THCS Hải Phòng Bài 4 5
 
-## [0.286] HSG9_004.pdf - trang 2
-Trang 3/3 
-Bài 4 (5,0 điểm). CHỤP ẢNH 
- Dọc theo con đường dẫn vào nhà ông bà BiBo được trang trí bởi 𝑛 chậu hoa, mỗi chậu 
-hoa trồng một loại hoa khác nhau. Chậu hoa thứ 𝑖 có 𝑎𝑖 bông hoa. BiBo quyết định chọn một 
-dãy các chậu hoa liên tiếp dọc theo lối đi để bố trí khu vực chụp ảnh cho khách đến chơi nhà. 
-Để khu vực chụp ảnh không quá đơn điệu, BiBo muốn dãy các chậu hoa được chọn có đúng 
-𝑘 chậu hoa có số bông hoa là số lẻ. Vì có quá nhiều cách chọn, BiBo đang phân vân không 
-biết chọn như thế nào. 
-Yêu cầu: Em hãy giúp BiBo đếm số cách chọn dãy các chậu hoa thoả mãn điều kiện đưa ra. 
-Dữ liệu vào: Có cấu trúc như sau: 
-+ Dòng 1: Hai số nguyên 𝑛, 𝑘 (0 ≤ 𝑘 ≤ 𝑛); 
-+ Dòng 2: 𝑛 số nguyên 𝑎1, 𝑎2, … , 𝑎𝑛. 
-Kết quả: In ra một số nguyên duy nhất thỏa mãn yêu cầu bài toán. 
-Ví dụ:
+## [0.287] HSG9_002.pdf - trang 2
+Trang 3/3  
+Dữ liệu vào: Đọc từ tệp văn bản BAI4.INP: 
+• Dòng đầu tiên chứa hai số nguyên dương N và K (2 ≤ K < N); 
+• Dòng thứ hai chứa N số nguyên dương A1, A2, ..., An (0 ≤ Ai ≤ 109) là các 
+vị trí cần xây dựng. Các vị trí này chưa sắp xếp. 
+Dữ liệu ra: Ghi ra tệp văn bản BAI4.OUT giá trị của X. 
+Ví dụ: 
+ 
+BAI4.INP BAI4.OUT Giải thích 
+5 3 
+1 2 8 4 9 
+3 Có thể chọn các vị trí để xây dựng, chẳng hạn: 
+- Vị trí (2, 8, 4): Khoảng cách giữa hai thành lũy 
+gần nhất là 2. 
+- Vị trí (1, 8, 4): Khoảng cách giữa hai thành lũy 
+gần nhất là 3. 
+- Vị trí (8, 4, 9): Khoảng cách giữa hai thành lũy 
+gần nhất là 1. 
+.... 
+Vậy đáp án là 3 
+Ràng buộc: 
+• Subtask 1 (40% số điểm): N ≤ 100; 
+• Subtask 2 (60% số điểm): N ≤ 105. 
+ 
+HẾT 
+Ghi chú: Giám thị không giải thích gì thêm.
 
 Kết quả: Đúng (top-1)

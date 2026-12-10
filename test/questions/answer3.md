@@ -24,50 +24,70 @@ thông tin cá nhân nào vào file bài làm.
 Hãy lập trình giải các bài toán sau:
 HSG Tin học THCS Hải Phòng 1
 
-## [0.247] HSG9_002.pdf - trang 0
-Trang 1/3  
- 
-SỞ GIÁO DỤC VÀ ĐÀO TẠO 
-QUẢNG NGÃI 
- 
-ĐỀ CHÍNH THỨC 
-(Đề thi có 03 trang) 
-KỲ THI CHỌN HỌC SINH GIỎI CẤP TỈNH LỚP 9 
-NĂM HỌC 2025-2026 
-Ngày thi: 27/3/2026 
-Môn thi: Tin học 
-Thời gian làm bài: 150 phút 
-TỔNG QUAN ĐỀ THI 
- 
-Tên bài File chương trình File dữ liệu vào File dữ liệu ra Thời gian chạy tối đa 
-Bài 1 BAI1.* BAI1.INP BAI1.OUT 1 giây 
-Bài 2 BAI2.* BAI2.INP BAI2.OUT 1 giây 
-Bài 3 BAI3.* BAI3.INP BAI3.OUT 1 giây 
-Bài 4 BAI4.* BAI4.INP BAI4.OUT 1 giây 
-(Dấu * được thay thế bởi PY hoặc CPP của ngôn ngữ lập trình được sử dụng tương 
-ứng là Python hoặc C++) 
-Lập trình giải các bài toán sau: 
-Bài 1. (5,0 điểm) 
-Cho số nguyên dương N (0 < N ≤ 2 × 109). 
-Yêu cầu: Tính tổng bình phương các chữ số của N. 
-Dữ liệu vào: Từ tệp văn bản BAI1.INP gồm một số nguyên dương N.
-
-## [0.265] HaiPhong2025.pdf - trang 2
-nhau và độ dài xâu không quá 105 ký tự).
+## [0.263] HaiPhong2025.pdf - trang 3
+Kỳ Thi HSG Thành Phố Cấp THCS
+Năm học 2024 – 2025 Môn: Tin học
+Bài 3
+Bạn An có một bộ sách hay và muốn chia sẻ với các bạn trong câu lạc bộ đọc sách của
+trường. Có N yêu cầu được mượn cuốn sách này từ các bạn trong câu lạc bộ, yêu cầu thứ i
+(1 ≤ i ≤ N) cho biết thời điểm mượn sách là ai và thời điểm trả là bi. Bạn An có thể chấp
+nhận hoặc từ chối đối với một yêu cầu.
+Yêu cầu: Hãy lập trình giúp bạn An chọn các yêu cầu mượn sách của các bạn sao cho đáp
+ứng được nhiều yêu cầu nhất. Đảm bảo khoảng thời gian sử dụng của hai yêu cầu là không
+giao nhau.
+Input
+Dữ liệu vào từ tệp văn bản BAI3.INP gồm:
+• Dòng đầu tiên chứa số nguyên dương N (N ≤ 104);
+• Dòng thứ i trong số N dòng tiếp theo chứa hai số nguyên dương ai, bi với (0 < ai < bi ≤
+32 000) (1 ≤ i ≤ N).
 Output
-Kết quả ghi ra tệp văn bản BAI2.OUT số chính phương lớn nhất tìm được hoặc số −1 nếu
-không tìm được số chính phương nào.
+Kết quả ghi ra tệp văn bản BAI3.OUT một số nguyên K là số các yêu cầu được chấp nhận.
 Subtasks
-• 30% số điểm: Xâu S có độ dài không quá 250 ký tự;
-• 30% số điểm: Xâu S có độ dài không quá 103 ký tự;
+• 30% số điểm: N ≤ 100; ai < bi ≤ 103
+• 30% số điểm: 100 < N ≤ 103; ai < bi ≤ 103;
 • 40% số điểm: Theo dữ liệu đề bài.
 Sample Input 1 Sample Output 1
-aBc2144gHf81Dgf09gf 81
-Sample Input 2 Sample Output 2
-dGaf21eac056Ude00132aV -1
+5
+7 9
+2 4
+1 3
+1 6
+4 7
+3
 Notes
-Test 1: Các số có trong xâu S là 2144; 81; 9. Số chính phương lớn nhất tìm được là 81.
-Test 2: Các số có trong xâu S là 21; 56; 132 không có số chính phương.
-HSG Tin học THCS Hải Phòng Bài 2 3
+Các yêu cầu được chấp thuận là: 1 3; 4 7; 7 9.
+HSG Tin học THCS Hải Phòng Bài 3 4
+
+## [0.264] HaiPhong2025.pdf - trang 1
+Kỳ Thi HSG Thành Phố Cấp THCS
+Năm học 2024 – 2025 Môn: Tin học
+Bài 1
+Cho một số nguyên dương A.
+Yêu cầu: Viết chương trình kiểm tra xem A có phải là diện tích của một tam giác vuông có
+các cạnh là số nguyên hay không. Nếu có in ra YES, nếu không in ra NO.
+Input
+Dữ liệu vào từ tệp BAI1.INP gồm:
+• Dòng đầu chứa số nguyên T (T ≤ 1000) là số lượng số A cần kiểm tra.
+• T dòng tiếp theo mỗi dòng ghi một số A (A ≤ 106).
+Output
+Kết quả ghi ra tệp BAI1.OUT gồm T dòng, mỗi dòng là một chữ YES hoặc NO tương
+ứng với dữ liệu đề bài.
+Subtasks
+• 20% số điểm: T = 2 và A ≤ 100;
+• 30% số điểm: 2 < T ≤ 100 và A ≤ 100;
+• 50% số điểm: Theo dữ liệu đề bài.
+Sample Input 1 Sample Output 1
+3
+6
+24
+50
+YES
+YES
+NO
+Notes
+Với A = 6, tam giác vuông thỏa mãn yêu cầu đề bài có các cạnh lần lượt là: 3; 4; 5.
+Với A = 24, tam giác vuông thỏa mãn yêu cầu đề bài có các cạnh lần lượt là: 6; 8; 10.
+Với A = 50, không có tam giác vuông nào thỏa mãn yêu cầu đề bài.
+HSG Tin học THCS Hải Phòng Bài 1 2
 
 Kết quả: Đúng (top-1)
