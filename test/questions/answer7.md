@@ -1,6 +1,6 @@
 # Tìm đoạn liên tiếp dài nhất trong xâu chỉ gồm A và B sao cho số chữ A bằng số chữ B
 
-## [0.255] HSG9_002.pdf - trang 1
+## [0.255] HSG9_002.pdf - page 1
 Trang 2/3  
 BÀI 3. (5.0 điểm) 
 Trong chuyến thám hiểm đến hành tinh Golden, nhóm bạn Nô-bi-ta vô tình khám 
@@ -13,7 +13,7 @@ Do đoạn mật mã rất dài nên các bạn giúp đỡ nhóm Nô-bi-ta hoà
 Yêu cầu: Hãy tìm và in ra độ dài của đoạn chữ cân bằng hoàn hảo dài nhất trong 
 đoạn mật mã S.
 
-## [0.260] HSG9_002.pdf - trang 1
+## [0.260] HSG9_002.pdf - page 1
 đoạn mật mã S. 
 Dữ liệu vào: Từ tệp văn bản BAI3.INP gồm một xâu S (chỉ gồm hai loại ký tự 'A' và 
 'B'). Độ dài của S không vượt quá 106. 
@@ -33,7 +33,7 @@ Ràng buộc:
 BÀI 4. (5.0 điểm) 
 Trong tựa game chiến thuật "Đế Chế Cổ Đại", bạn đóng vai một vị tướng quân
 
-## [0.265] HaiPhong2025.pdf - trang 2
+## [0.265] HaiPhong2025.pdf - page 2
 Kỳ Thi HSG Thành Phố Cấp THCS
 Năm học 2024 – 2025 Môn: Tin học
 Bài 2
@@ -49,4 +49,4 @@ chữ cái tiếng Anh và chữ số (dữ liệu đảm bảo xâu S có khôn
 nhau và độ dài xâu không quá 105 ký tự).
 Output
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

@@ -1,6 +1,6 @@
 # Đề Quảng Ngãi bài 1: tính tổng bình phương các chữ số của N
 
-## [0.239] HSG9_002.pdf - trang 0
+## [0.239] HSG9_002.pdf - page 0
 Trang 1/3  
  
 SỞ GIÁO DỤC VÀ ĐÀO TẠO 
@@ -28,7 +28,7 @@ Cho số nguyên dương N (0 < N ≤ 2 × 109).
 Yêu cầu: Tính tổng bình phương các chữ số của N. 
 Dữ liệu vào: Từ tệp văn bản BAI1.INP gồm một số nguyên dương N.
 
-## [0.241] HaiPhong2025.pdf - trang 2
+## [0.241] HaiPhong2025.pdf - page 2
 nhau và độ dài xâu không quá 105 ký tự).
 Output
 Kết quả ghi ra tệp văn bản BAI2.OUT số chính phương lớn nhất tìm được hoặc số −1 nếu
@@ -46,7 +46,7 @@ Test 1: Các số có trong xâu S là 2144; 81; 9. Số chính phương lớn n
 Test 2: Các số có trong xâu S là 21; 56; 132 không có số chính phương.
 HSG Tin học THCS Hải Phòng Bài 2 3
 
-## [0.264] HSG9_004.pdf - trang 0
+## [0.264] HSG9_004.pdf - page 0
 tên SBD của mình, thí dụ: D:\04001. 
 ĐỀ BÀI 
 Bài 1 (5.0 điểm). TRÒ CHƠI  
@@ -62,4 +62,4 @@ sinh được tham gia.
 Dữ liệu vào: Có cấu trúc như sau: 
 + Dòng 1: số nguyên dương 𝑇 là số lượng lớp (1 ≤ 𝑇 ≤ 105);
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

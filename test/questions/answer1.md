@@ -1,6 +1,6 @@
 # Bài nào yêu cầu tính tổng tất cả các ước nguyên dương của một số n lớn đến 10^12?
 
-## [0.221] Array.pdf - trang 0
+## [0.221] Array.pdf - page 0
 Vòng Lặp – Mảng – Sắp Xếp
 Training Contest
 A. Tổng Ước Số
@@ -20,7 +20,7 @@ Notes
 Các ước của 12 là 1, 2, 3, 4, 6, 12, có tổng bằng 28.
 AlgoCore 2026 A. Tổng Ước Số 1
 
-## [0.278] HSG9_002.pdf - trang 0
+## [0.278] HSG9_002.pdf - page 0
 Trang 1/3  
  
 SỞ GIÁO DỤC VÀ ĐÀO TẠO 
@@ -48,7 +48,7 @@ Cho số nguyên dương N (0 < N ≤ 2 × 109).
 Yêu cầu: Tính tổng bình phương các chữ số của N. 
 Dữ liệu vào: Từ tệp văn bản BAI1.INP gồm một số nguyên dương N.
 
-## [0.281] HSG_005.pdf - trang 0
+## [0.281] HSG_005.pdf - page 0
 Bài 2 (6 điểm). Số có 3 ước  
 Một số nguyên dương có đúng 3 ước số nguyên dương khác nhau được gọi là số TNUM. 
 Cho trước một dãy N số nguyên dương, xác định các số đã cho có phải là số TNUM hay 
@@ -59,4 +59,4 @@ Dữ liệu: Vào từ tệp văn bản TNUM.INP có cấu trúc như sau:
 Kết quả: Ghi ra tệp văn bản TNUM.OUT gồm N dòng, dòng thứ i ghi YES nếu số thứ i là số 
 TNUM, ngược lại thì ghi NO.
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

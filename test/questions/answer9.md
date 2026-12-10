@@ -1,6 +1,6 @@
 # Đếm số cách chọn dãy chậu hoa liên tiếp có đúng k chậu có số bông hoa lẻ
 
-## [0.157] HSG9_004.pdf - trang 2
+## [0.157] HSG9_004.pdf - page 2
 Trang 3/3 
 Bài 4 (5,0 điểm). CHỤP ẢNH 
  Dọc theo con đường dẫn vào nhà ông bà BiBo được trang trí bởi 𝑛 chậu hoa, mỗi chậu 
@@ -16,7 +16,7 @@ Dữ liệu vào: Có cấu trúc như sau:
 Kết quả: In ra một số nguyên duy nhất thỏa mãn yêu cầu bài toán. 
 Ví dụ:
 
-## [0.277] HSG9_004.pdf - trang 1
+## [0.277] HSG9_004.pdf - page 1
 Ban tổ chức cần xử lí 𝑞 truy vấn.  
 Yêu cầu: Với mỗi truy vấn, hãy cho biết có bao nhiêu tác phẩm có đúng 𝑘 điểm bình chọn. 
 Dữ liệu vào: Có cấu trúc như sau: 
@@ -42,7 +42,7 @@ Ràng buộc:
  - Subtask 2 (30% số điểm): 2. 103 ≤ 𝑛 ≤ 105; 1 ≤ 𝑞 ≤ 105; 𝑎𝑖, 𝑘 ≤ 106. 
  - Subtask 3 (40% số điểm): 2. 103 ≤ 𝑛 ≤ 105; 1 ≤ 𝑞 ≤ 105; 𝑎𝑖, 𝑘 ≤ 109.
 
-## [0.297] HSG_005.pdf - trang 1
+## [0.297] HSG_005.pdf - page 1
 Trang 2 
  
 Ví dụ: 
@@ -72,4 +72,4 @@ CAPSO.INP CAPSO.OUT
  
 3
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

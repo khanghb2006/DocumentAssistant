@@ -1,6 +1,6 @@
 # Viết liền các số 1, 2, 3, ... thành một dãy chữ số, làm sao tìm chữ số ở vị trí thứ k?
 
-## [0.219] Array.pdf - trang 1
+## [0.219] Array.pdf - page 1
 Vòng Lặp – Mảng – Sắp Xếp
 Training Contest
 B. Chữ Số Thứ K
@@ -23,7 +23,7 @@ Notes
 Chín vị trí đầu là các số từ 1 đến 9. Vị trí 10, 11 thuộc số 10; vị trí 14, 15 thuộc số 12.
 AlgoCore 2026 B. Chữ Số Thứ K 2
 
-## [0.274] HaiPhong2025.pdf - trang 4
+## [0.274] HaiPhong2025.pdf - page 4
 Kỳ Thi HSG Thành Phố Cấp THCS
 Năm học 2024 – 2025 Môn: Tin học
 Bài 4
@@ -47,7 +47,7 @@ Sample Input 2 Sample Output 2
 29 97
 Notes
 
-## [0.286] HSG9_004.pdf - trang 2
+## [0.286] HSG9_004.pdf - page 2
 Trang 3/3 
 Bài 4 (5,0 điểm). CHỤP ẢNH 
  Dọc theo con đường dẫn vào nhà ông bà BiBo được trang trí bởi 𝑛 chậu hoa, mỗi chậu 
@@ -63,4 +63,4 @@ Dữ liệu vào: Có cấu trúc như sau:
 Kết quả: In ra một số nguyên duy nhất thỏa mãn yêu cầu bài toán. 
 Ví dụ:
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

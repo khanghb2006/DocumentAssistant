@@ -1,6 +1,6 @@
 # Bội số đặc biệt là gì? Số chỉ gồm toàn chữ số 9 và chia hết cho P
 
-## [0.161] HSG9_004.pdf - trang 1
+## [0.161] HSG9_004.pdf - page 1
 Trang 2/3 
 Bài 2 (5.0 điểm). BỘI SỐ ĐẶC BIỆT 
 Bo đang luyện thi vào lớp 10 chuyên Tin của trường THPT chuyên A. Chủ đề thầy giáo 
@@ -16,7 +16,7 @@ Kết quả: In ra một số duy nhất là số lượng các số 𝑋 thoả
 Ví dụ: 
 INPUT OUTPUT Giải thích
 
-## [0.270] HaiPhong2025.pdf - trang 4
+## [0.270] HaiPhong2025.pdf - page 4
 Kỳ Thi HSG Thành Phố Cấp THCS
 Năm học 2024 – 2025 Môn: Tin học
 Bài 4
@@ -40,7 +40,7 @@ Sample Input 2 Sample Output 2
 29 97
 Notes
 
-## [0.295] HSG_005.pdf - trang 0
+## [0.295] HSG_005.pdf - page 0
 (Pascal, Free Pascal, C++ hoặc Python) 
 Bài 1 (6 điểm). Chia hết 
  Cho số nguyên dương N và hai số nguyên tố A, B. Hỏi có bao nhiêu số không lớn hơn 
@@ -62,4 +62,4 @@ Giới hạn:
  Subtask 2: Có 4 test (10%) tương ứng với 0,6 điểm với 106<N≤109, A, B<N. 
 Bài 2 (6 điểm). Số có 3 ước
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

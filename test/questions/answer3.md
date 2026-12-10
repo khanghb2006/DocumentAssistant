@@ -1,6 +1,6 @@
 # Đề thi học sinh giỏi Tin học THCS Hải Phòng năm học 2024-2025 thi ngày nào và làm trong bao lâu?
 
-## [0.157] HaiPhong2025.pdf - trang 0
+## [0.157] HaiPhong2025.pdf - page 0
 Kỳ Thi HSG Thành Phố Cấp THCS
 Năm học 2024 – 2025 Môn: Tin học
 SỞ GIÁO DỤC VÀ ĐÀO TẠO KỲ THI
@@ -24,7 +24,7 @@ thông tin cá nhân nào vào file bài làm.
 Hãy lập trình giải các bài toán sau:
 HSG Tin học THCS Hải Phòng 1
 
-## [0.247] HSG9_002.pdf - trang 0
+## [0.247] HSG9_002.pdf - page 0
 Trang 1/3  
  
 SỞ GIÁO DỤC VÀ ĐÀO TẠO 
@@ -52,7 +52,7 @@ Cho số nguyên dương N (0 < N ≤ 2 × 109).
 Yêu cầu: Tính tổng bình phương các chữ số của N. 
 Dữ liệu vào: Từ tệp văn bản BAI1.INP gồm một số nguyên dương N.
 
-## [0.265] HaiPhong2025.pdf - trang 2
+## [0.265] HaiPhong2025.pdf - page 2
 nhau và độ dài xâu không quá 105 ký tự).
 Output
 Kết quả ghi ra tệp văn bản BAI2.OUT số chính phương lớn nhất tìm được hoặc số −1 nếu
@@ -70,4 +70,4 @@ Test 1: Các số có trong xâu S là 2144; 81; 9. Số chính phương lớn n
 Test 2: Các số có trong xâu S là 21; 56; 132 không có số chính phương.
 HSG Tin học THCS Hải Phòng Bài 2 3
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

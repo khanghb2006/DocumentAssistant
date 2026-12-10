@@ -1,6 +1,6 @@
 # Tìm số chính phương lớn nhất xuất hiện trong một xâu gồm chữ cái và chữ số
 
-## [0.181] HaiPhong2025.pdf - trang 2
+## [0.181] HaiPhong2025.pdf - page 2
 nhau và độ dài xâu không quá 105 ký tự).
 Output
 Kết quả ghi ra tệp văn bản BAI2.OUT số chính phương lớn nhất tìm được hoặc số −1 nếu
@@ -18,7 +18,7 @@ Test 1: Các số có trong xâu S là 2144; 81; 9. Số chính phương lớn n
 Test 2: Các số có trong xâu S là 21; 56; 132 không có số chính phương.
 HSG Tin học THCS Hải Phòng Bài 2 3
 
-## [0.238] HaiPhong2025.pdf - trang 2
+## [0.238] HaiPhong2025.pdf - page 2
 Kỳ Thi HSG Thành Phố Cấp THCS
 Năm học 2024 – 2025 Môn: Tin học
 Bài 2
@@ -34,7 +34,7 @@ chữ cái tiếng Anh và chữ số (dữ liệu đảm bảo xâu S có khôn
 nhau và độ dài xâu không quá 105 ký tự).
 Output
 
-## [0.275] HSG9_002.pdf - trang 0
+## [0.275] HSG9_002.pdf - page 0
 Trang 1/3  
  
 SỞ GIÁO DỤC VÀ ĐÀO TẠO 
@@ -62,4 +62,4 @@ Cho số nguyên dương N (0 < N ≤ 2 × 109).
 Yêu cầu: Tính tổng bình phương các chữ số của N. 
 Dữ liệu vào: Từ tệp văn bản BAI1.INP gồm một số nguyên dương N.
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)

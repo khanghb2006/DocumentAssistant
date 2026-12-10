@@ -1,6 +1,6 @@
 # Bài toán kiểm tra một số A có phải là diện tích của tam giác vuông có cạnh nguyên hay không
 
-## [0.188] HaiPhong2025.pdf - trang 1
+## [0.188] HaiPhong2025.pdf - page 1
 Kỳ Thi HSG Thành Phố Cấp THCS
 Năm học 2024 – 2025 Môn: Tin học
 Bài 1
@@ -29,12 +29,12 @@ NO
 Notes
 Với A = 6, tam giác vuông thỏa mãn yêu cầu đề bài có các cạnh lần lượt là: 3; 4; 5.
 
-## [0.211] HaiPhong2025.pdf - trang 1
+## [0.211] HaiPhong2025.pdf - page 1
 Với A = 24, tam giác vuông thỏa mãn yêu cầu đề bài có các cạnh lần lượt là: 6; 8; 10.
 Với A = 50, không có tam giác vuông nào thỏa mãn yêu cầu đề bài.
 HSG Tin học THCS Hải Phòng Bài 1 2
 
-## [0.285] Array.pdf - trang 3
+## [0.285] Array.pdf - page 3
 Vòng Lặp – Mảng – Sắp Xếp
 Training Contest
 D. Vị Trí Cân Bằng
@@ -58,4 +58,4 @@ Notes
 Chỉ có vị trí 3 cân bằng vì 1 + 2 = 2 + 1.
 AlgoCore 2026 D. Vị Trí Cân Bằng 4
 
-Kết quả: Đúng (top-1)
+Result: Hit (top-1)
