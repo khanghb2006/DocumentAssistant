@@ -9,5 +9,5 @@ class Settings:
     chunk_size : int = 800 
     chunk_overlap : int = 80
     llm_model : str = "gemini-3.5-flash-lite"
-    max_distance : float = 0.34 # best chunk farther than this = off topic then skip the LLM
+    max_distance : float = 0.40 # best chunk farther than this = off topic then skip the LLM
 settings = Settings()
