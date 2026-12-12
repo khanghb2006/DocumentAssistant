@@ -85,8 +85,16 @@ with st.sidebar:
 
     names = sorted(p.name for p in settings.docs_dir.iterdir() if p.suffix.lower() in _LOADERS)
     st.subheader(f"Tài liệu ({len(names)})")
+    # A file on disk is searchable only if the store has chunks from it (scanned PDFs have none)
+    metadatas = get_store().get(include=["metadatas"])["metadatas"]
+    indexed = {Path(m["source"]).name for m in metadatas}
     for name in names:
-        st.caption(f":material/description: {name}")
+        if name in indexed:
+            st.caption(f":material/description: {name}")
+        else:
+            st.caption(f":orange[:material/warning: {name} (chưa tìm kiếm được)]")
+    if set(names) - indexed:
+        st.caption("File có cảnh báo chưa được nạp, hoặc là PDF scan không có chữ.")
 
 st.title("Document Assistant")
 if not turns:
