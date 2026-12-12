@@ -82,6 +82,7 @@ The full run also reports correct refusals, false refusals and valid citations.
 ## Limitations
 
 - **Scanned PDFs are not supported.** Files without extractable text cannot be ingested; OCR is out of scope.
+- **Weak at whole-document questions.** Search returns only the closest chunks and ignores file names, so counting or listing everything in one file can fail.
 - **No document removal.** The UI can add documents but not replace or delete them. To start over, delete `chroma_db/` and re-run ingestion.
 - **Chat history is not saved.** Reloading the page clears it.
 - **Single-user, local-only.** There is no authentication and no production deployment.
