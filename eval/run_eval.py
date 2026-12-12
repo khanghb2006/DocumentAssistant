@@ -1,51 +1,102 @@
+"""
+    Measure retrieval and answer uality on the questions in eval/questions.json 
+    
+    Usage : 
+        python -m eval.run_eval     # full run , calls the LLM
+        python -m eval.run_eval --no-llm    # retrieval only, free
+"""
+
+import json
 import re
+import sys
+import time
 from pathlib import Path
 
+from app.generator import  NOT_FOUND , answer
 from app.retriever import search
 
-QUESTIONS_DIR = Path("test/questions")
-TOP_K = 3
-SOURCE_PATTERN = re.compile(r"Nguồn đúng:\s*(.+?),\s*trang\s*(\d+)")
+QUESTIONS_FILE = Path("eval/questions.json")
+K_VALUES = (3 , 8)
+ANSWER_K = 8 # number of chunks the chatbot sends to the LLM
 
+# Matches "[file , trang N]"
+CITATION = re.compile(r"[\[;]\s*([^\[\];,]+),\s*trang\s*(\d+)")
 
-def load_case(path: Path) -> tuple[str, str, int]:
-    text = path.read_text(encoding="utf-8")
-    match = SOURCE_PATTERN.search(text)
-    if match is None:
-        raise ValueError(f"{path.name}: missing line 'Nguồn đúng: <file>, trang <số>'")
-    return text.splitlines()[0], match[1].strip(), int(match[2])
+# A source is identified by (file name , 0-based page)
+Source = tuple[str , int]
 
+def load_cases() -> list[dict]:
+    return json.loads(QUESTIONS_FILE.read_text(encoding="utf-8"))
 
-def find_rank(results, file: str, page: int) -> int | None:
-    for rank, (doc, _) in enumerate(results, start=1):
-        meta = doc.metadata
-        if Path(meta["source"]).name == file and meta.get("page") == page:
-            return rank
-    return None
+def expected_sources(case : dict) -> set[Source]:
+    return {(s["file"], s["page"]) for s in case["sources"]}
 
+def retrieved_sources(question : str , k : int) -> set[Source]:
+    return {(Path(docs.metadata["source"]).name , docs.metadata.get("page" , 0))
+                for docs , _ in search(question , k)}
+    
 
-def write_answer(path: Path, question: str, results, rank: int | None) -> None:
-    lines = [f"# {question}", ""]
-    for doc, score in results:
-        meta = doc.metadata
-        lines += [f"## [{score:.3f}] {Path(meta['source']).name} - page {meta.get('page', '-')}",
-                  doc.page_content, ""]
-    lines.append(f"Result: {'Hit (top-' + str(rank) + ')' if rank else 'Miss'}")
-    path.write_text("\n".join(lines), encoding="utf-8")
+def cited_sources(reply : str) -> set[Source]:
+    # The bot show 1-based pages, metadata is 0-based
+    return {(file.strip() , int(page) - 1) 
+            for file , page in CITATION.findall(reply)}
+    
+def evaluate_retrieval(cases : list[dict] , k : int) -> None:
+    # Out-of-scope cases have no source to find
+    cases = [c for c in cases if c["sources"]]
+    
+    misses = [c["id"] for c in cases
+              if not expected_sources(c) <= retrieved_sources(c["question"] , k)]
+    
+    print(f"Hit rate@{k} : {len(cases) - len(misses)}/{len(cases)} missed ids : {misses}")
+    
 
-
+def evaluate_answers(cases : list[dict]) -> None:
+    correct_refusals, false_refusals, valid_citations = [] , [] , []
+    errors = []
+    
+    for case in cases:
+        time.sleep(5)
+        try:
+            reply = "".join(answer(case["question"] , ANSWER_K)).strip()
+            
+        except Exception as e:
+            errors.append(case["id"])
+            print(f"{case["id"]:> 2} ERROR {e}")
+            continue
+        
+        refused = reply.startswith(NOT_FOUND)
+        
+        if not case["sources"]:
+            correct_refusals.append(refused)
+        else:
+            false_refusals.append(refused)
+            
+            if not refused:
+                cited = cited_sources(reply)
+                
+                valid_citations.append(bool(cited) and cited <= 
+                        retrieved_sources(case["question"] , ANSWER_K))
+                
+        print(f"{case['id']:>2} {"REFUSED" if refused else "ANSWERED"}")
+            
+    
+    print(f"\nCorrect refusals: {sum(correct_refusals)}/{len(correct_refusals)}")
+    print(f"False refusals:   {sum(false_refusals)}/{len(false_refusals)}")
+    print(f"Valid citations:  {sum(valid_citations)}/{len(valid_citations)}")
+    if errors:
+        print(f"Skipped because of errors: {errors}")
+        
+        
 def main() -> None:
-    paths = sorted(QUESTIONS_DIR.glob("question*.md"), key=lambda p: int(p.stem[8:]))
-    hits = 0
-    for path in paths:
-        question, file, page = load_case(path)
-        results = search(question, k=TOP_K)
-        rank = find_rank(results, file, page)
-        hits += rank is not None
-        write_answer(path.with_name(path.name.replace("question", "answer")), question, results, rank)
-        print(f"{path.stem:<11} {'HIT top-' + str(rank) if rank else 'MISS':<10} {question[:60]}")
-    print(f"\nHit rate@{TOP_K}: {hits}/{len(paths)}")
-
-
+    cases = load_cases()
+    
+    for k in K_VALUES:
+        evaluate_retrieval(cases , k)
+    
+    if "--no-llm" not in sys.argv:
+        print()
+        evaluate_answers(cases)
+        
 if __name__ == "__main__":
     main()

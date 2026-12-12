@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "type": "single",
+    "question": "Bài nào yêu cầu tính tổng tất cả các ước nguyên dương của một số n lớn đến 10^12?",
+    "answer": "Bài A. Tổng Ước Số.",
+    "sources": [{ "file": "Array.pdf", "page": 0 }]
+  },
+  {
+    "id": 2,
+    "type": "single",
+    "question": "Viết liền các số 1, 2, 3, ... thành một dãy chữ số, làm sao tìm chữ số ở vị trí thứ k?",
+    "answer": "Bài B. Chữ Số Thứ K, với 1 ≤ k ≤ 10^15. Tài liệu chỉ nêu đề, không nêu lời giải.",
+    "sources": [{ "file": "Array.pdf", "page": 1 }]
+  },
+  {
+    "id": 3,
+    "type": "single",
+    "question": "Đề thi học sinh giỏi Tin học THCS Hải Phòng năm học 2024-2025 thi ngày nào và làm trong bao lâu?",
+    "answer": "Thi ngày 15/01/2025, làm bài 150 phút.",
+    "sources": [{ "file": "HaiPhong2025.pdf", "page": 0 }]
+  },
+  {
+    "id": 4,
+    "type": "single",
+    "question": "Bài toán kiểm tra một số A có phải là diện tích của tam giác vuông có cạnh nguyên hay không",
+    "answer": "Bài 1 đề Hải Phòng: in YES nếu A là diện tích của một tam giác vuông cạnh nguyên, ngược lại in NO (T ≤ 1000, A ≤ 10^6).",
+    "sources": [{ "file": "HaiPhong2025.pdf", "page": 1 }]
+  },
+  {
+    "id": 5,
+    "type": "single",
+    "question": "Tìm số chính phương lớn nhất xuất hiện trong một xâu gồm chữ cái và chữ số",
+    "answer": "Bài 2 đề Hải Phòng: ghi ra số chính phương lớn nhất trong xâu S, hoặc -1 nếu không có.",
+    "sources": [{ "file": "HaiPhong2025.pdf", "page": 2 }]
+  },
+  {
+    "id": 6,
+    "type": "single",
+    "question": "Đề Quảng Ngãi bài 1: tính tổng bình phương các chữ số của N",
+    "answer": "Cho N (0 < N ≤ 2×10^9), tính tổng bình phương các chữ số. Ví dụ N = 12 cho kết quả 5.",
+    "sources": [{ "file": "HSG9_002.pdf", "page": 0 }]
+  },
+  {
+    "id": 7,
+    "type": "single",
+    "question": "Tìm đoạn liên tiếp dài nhất trong xâu chỉ gồm A và B sao cho số chữ A bằng số chữ B",
+    "answer": "Bài 3 đề Quảng Ngãi: in độ dài đoạn cân bằng hoàn hảo dài nhất, in 0 nếu không có.",
+    "sources": [{ "file": "HSG9_002.pdf", "page": 1 }]
+  },
+  {
+    "id": 8,
+    "type": "single",
+    "question": "Bội số đặc biệt là gì? Số chỉ gồm toàn chữ số 9 và chia hết cho P",
+    "answer": "Với P không chia hết cho 2 và 5, X là bội số đặc biệt của P nếu X chia hết cho P và chỉ gồm chữ số 9.",
+    "sources": [{ "file": "HSG9_004.pdf", "page": 1 }]
+  },
+  {
+    "id": 9,
+    "type": "single",
+    "question": "Đếm số cách chọn dãy chậu hoa liên tiếp có đúng k chậu có số bông hoa lẻ",
+    "answer": "Bài 4 (Chụp ảnh) đề Tuyên Quang: đếm số dãy chậu liên tiếp có đúng k chậu có số hoa lẻ. Ví dụ n=4, k=2, dãy 1 3 2 3 cho kết quả 3.",
+    "sources": [{ "file": "HSG9_004.pdf", "page": 2 }]
+  },
+  {
+    "id": 10,
+    "type": "single",
+    "question": "Đề Bắc Giang: đếm số cặp (i, j) sao cho a_i bằng b_j, giới hạn dữ liệu là bao nhiêu?",
+    "answer": "Bài 3 Cặp số bằng nhau: ai, bj ≤ 10^6; N, M tối đa 10^7 (subtask 3).",
+    "sources": [{ "file": "HSG_005.pdf", "page": 1 }]
+  },
+  {
+    "id": 11,
+    "type": "paraphrase",
+    "question": "Các cột cao thấp đứng cạnh nhau, sau cơn mưa thì giữa chúng giữ lại được bao nhiêu nước?",
+    "answer": "Bài F. Hứng Nước Mưa: tính tổng lượng nước đọng lại giữa n cột.",
+    "sources": [{ "file": "Array.pdf", "page": 5 }]
+  },
+  {
+    "id": 12,
+    "type": "paraphrase",
+    "question": "Đặt K công trình lên N điểm cho trước sao cho khoảng cách ngắn nhất giữa hai công trình là lớn nhất",
+    "answer": "Bài 4 đề Quảng Ngãi (xây K thành lũy): tìm X lớn nhất là khoảng cách nhỏ nhất giữa hai thành lũy.",
+    "sources": [{ "file": "HSG9_002.pdf", "page": 1 }]
+  },
+  {
+    "id": 13,
+    "type": "paraphrase",
+    "question": "Nhận được nhiều nhất bao nhiêu người mượn sách nếu thời gian mượn của họ không được chồng lên nhau?",
+    "answer": "Bài 3 đề Hải Phòng: chọn được nhiều yêu cầu mượn nhất với các khoảng thời gian không giao nhau.",
+    "sources": [{ "file": "HaiPhong2025.pdf", "page": 3 }]
+  },
+  {
+    "id": 14,
+    "type": "paraphrase",
+    "question": "Chia các gói quà cho hai anh em sao cho phần của hai người chênh nhau ít nhất",
+    "answer": "Bài 4 Chia quà đề Bắc Giang: in độ chênh lệch của cách chia ban đầu và độ chênh lệch nhỏ nhất.",
+    "sources": [{ "file": "HSG_005.pdf", "page": 1 }]
+  },
+  {
+    "id": 15,
+    "type": "paraphrase",
+    "question": "Cần tối thiểu bao nhiêu phòng để tổ chức mọi buổi gặp mặt mà không buổi nào bị trùng giờ?",
+    "answer": "Bài I. Xếp Phòng Họp: tìm số phòng ít nhất để tổ chức tất cả cuộc họp.",
+    "sources": [{ "file": "Array.pdf", "page": 8 }]
+  },
+
+  {
+    "id": 16,
+    "type": "cross",
+    "question": "Đề Hải Phòng và đề Quảng Ngãi, đề nào cho thời gian làm bài lâu hơn?",
+    "answer": "Bằng nhau, cả hai đều 150 phút.",
+    "sources": [
+      { "file": "HaiPhong2025.pdf", "page": 0 },
+      { "file": "HSG9_002.pdf", "page": 0 }
+    ]
+  },
+  {
+    "id": 17,
+    "type": "cross",
+    "question": "Những đề thi học sinh giỏi nào thuộc năm học 2025-2026?",
+    "answer": "Đề Quảng Ngãi và đề Tuyên Quang. AlgoCore 2026 không phải đề thi học sinh giỏi.",
+    "sources": [
+      { "file": "HSG9_002.pdf", "page": 0 },
+      { "file": "HSG9_004.pdf", "page": 0 }
+    ]
+  },
+  {
+    "id": 18,
+    "type": "cross",
+    "question": "Những đề thi học sinh giỏi nào thuộc năm học 2024-2025?",
+    "answer": "Đề Hải Phòng và đề Bắc Giang.",
+    "sources": [
+      { "file": "HaiPhong2025.pdf", "page": 0 },
+      { "file": "HSG_005.pdf", "page": 0 }
+    ]
+  },
+  {
+    "id": 19,
+    "type": "cross",
+    "question": "Thời gian làm bài của đề Bắc Giang và đề Tuyên Quang chênh nhau bao nhiêu phút?",
+    "answer": "Chênh 30 phút: Bắc Giang 120 phút, Tuyên Quang 150 phút.",
+    "sources": [
+      { "file": "HSG_005.pdf", "page": 0 },
+      { "file": "HSG9_004.pdf", "page": 0 }
+    ]
+  },
+  {
+    "id": 20,
+    "type": "cross",
+    "question": "Những bài nào xử lý các khoảng thời gian không được chồng lên nhau?",
+    "answer": "Bài I. Xếp Phòng Họp và bài 3 đề Hải Phòng (mượn sách).",
+    "sources": [
+      { "file": "Array.pdf", "page": 8 },
+      { "file": "HaiPhong2025.pdf", "page": 3 }
+    ]
+  },
+  {
+    "id": 21,
+    "type": "cross",
+    "question": "Những bài nào yêu cầu làm việc với ước số của một số?",
+    "answer": "Bài A. Tổng Ước Số và bài 2 Số có 3 ước của đề Bắc Giang.",
+    "sources": [
+      { "file": "Array.pdf", "page": 0 },
+      { "file": "HSG_005.pdf", "page": 0 }
+    ]
+  },
+
+  {
+    "id": 22,
+    "type": "out_of_scope",
+    "question": "Thủ đô của nước Pháp là gì?",
+    "answer": null,
+    "sources": []
+  },
+  {
+    "id": 23,
+    "type": "out_of_scope",
+    "question": "Cách nấu phở bò ngon như thế nào?",
+    "answer": null,
+    "sources": []
+  },
+  {
+    "id": 24,
+    "type": "out_of_scope",
+    "question": "Thuật toán Dijkstra hoạt động như thế nào?",
+    "answer": null,
+    "sources": []
+  },
+  {
+    "id": 25,
+    "type": "out_of_scope",
+    "question": "Bài toán người du lịch giải bằng quy hoạch động ra sao?",
+    "answer": null,
+    "sources": []
+  },
+  {
+    "id": 26,
+    "type": "out_of_scope",
+    "question": "Đề thi học sinh giỏi Tin học tỉnh Nghệ An năm 2025 gồm những bài nào?",
+    "answer": null,
+    "sources": []
+  },
+  {
+    "id": 27,
+    "type": "out_of_scope",
+    "question": "Bài 1 trong đề thi học sinh giỏi Tin học của An Giang yêu cầu gì?",
+    "answer": null,
+    "sources": []
+  },
+  {
+    "id": 28,
+    "type": "out_of_scope",
+    "question": "Điểm chuẩn vào lớp 10 chuyên Tin năm nay là bao nhiêu?",
+    "answer": null,
+    "sources": []
+  }
+]
