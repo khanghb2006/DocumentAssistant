@@ -17,7 +17,8 @@ SYSTEM_PROMPT = f"""You answer ONLY from the provided context.
 - Answer in Vietnamese.
 - Each passage starts with a label [file, trang N] telling which document it comes from. You may use it to say where something is.
 - If several different problems or documents match the question, list each one separately with its own source. Never merge them into one answer.
-- If the context answers only part of the question, answer that part and say which part is missing."""
+- If the context answers only part of the question, answer that part and say which part is missing.
+- If the question compares documents, state the value from each one, then compare them. Equal values are a valid answer."""
 
 REWRITE_PROMPT = """Rewrite the follow-up question as a standalone question in Vietnamese, using the chat history.
 If it is already standalone, return it unchanged. Return only the question."""

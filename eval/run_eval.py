@@ -78,6 +78,9 @@ def evaluate_answers(cases : list[dict]) -> None:
                 valid_citations.append(bool(cited) and cited <= 
                         retrieved_sources(case["question"] , ANSWER_K))
                 
+        if "--show" in sys.argv:
+            print(reply)
+            
         print(f"{case['id']:>2} {"REFUSED" if refused else "ANSWERED"}")
             
     
@@ -90,6 +93,12 @@ def evaluate_answers(cases : list[dict]) -> None:
         
 def main() -> None:
     cases = load_cases()
+    
+    # Optional ids on the command line run only those cases
+    ids = {int(a) for a in sys.argv[1:] if a.isdigit()}
+    
+    if ids :
+        cases = [c for c in cases if c["id"] in ids]
     
     for k in K_VALUES:
         evaluate_retrieval(cases , k)
